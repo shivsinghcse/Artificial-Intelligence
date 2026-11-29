@@ -231,3 +231,7 @@ code --version
 
 
 - Visit [Setup Guide](./AI%20Course%20Setup.pdf) for more details
+
+
+# Day 2 - Your first LLM call & understand response
+
